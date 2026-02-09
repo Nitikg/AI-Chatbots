@@ -1,4 +1,5 @@
 const axios = require("axios");
+const FormData = require("form-data");
 const fs = require("fs");
 const path = require("path");
 const { analyzeImage, generateEnhancedImages } = require("./ai");
